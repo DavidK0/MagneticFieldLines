@@ -1,6 +1,9 @@
 # MEOW
 MEOW (More Environmental Overlays and Windows) is a mod for Kitten Space Agency that displays solar and planetary phenomenona, whether or not they are actually modeled in KSA. My goal is to recreate the sort of diagrams one might find in an astronomy textbook, in the 3D environment of KSA.
 
+<img width="405" height="251" alt="image" src="https://github.com/user-attachments/assets/a67f3528-e09c-4ab5-98f6-04afba9c770a" />
+
+
 # Current features
 * Earth's magnetosphere/magnetotail
 * The gravitational field
